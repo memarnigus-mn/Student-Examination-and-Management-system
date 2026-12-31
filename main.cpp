@@ -1,3 +1,7 @@
+//SMART EXAM AND MANAGEMENT SYSTEM PREPARED BY SECTION GROOUP 3 STUDENTS
+// Administrator username = admin, password =1234
+//for more information you can see documentation in github account
+ 
 #include <iostream>
 #include <fstream>
 #include <cstring>
