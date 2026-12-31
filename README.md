@@ -55,6 +55,6 @@ Limitations
 - Every student can see every exam.
 - Exams have no time limit.
 
-## Author
+Author
 
-Your Name
+Group 3 Students
