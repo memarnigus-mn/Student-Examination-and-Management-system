@@ -27,8 +27,8 @@ Concepts Used
 - A C++ compiler, such as the MinGW compiler that comes with Code::Blocks
 How to Run
 Code::Blocks
-1. Open SmartExam.cpp
-2. Choose **Build and run**.
+1. Open Smart Exam and management.cpp
+2. Choose Build and run.
 Command line
 bash
 g++ SmartExam.cpp -o SmartExam
